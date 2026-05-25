@@ -1,0 +1,10 @@
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\bin\Debug\T2(4).exe.config
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\bin\Debug\T2(4).exe
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\bin\Debug\T2(4).pdb
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\bin\Debug\Clases.dll
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\bin\Debug\Clases.pdb
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\obj\Debug\T2(4).csproj.AssemblyReference.cache
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\obj\Debug\T2(4).csproj.CoreCompileInputs.cache
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\obj\Debug\T2(4).csproj.Up2Date
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\obj\Debug\T2(4).exe
+C:\Users\UCC20316\Documents\CruzadoAlvarez-AlayaOcas\CruzadoAlvarez-AlayaOcas\T2(4)\obj\Debug\T2(4).pdb
